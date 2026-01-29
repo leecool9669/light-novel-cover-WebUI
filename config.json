@@ -1,0 +1,6 @@
+{
+  "application": "light-novel-cover",
+  "reference_model": "animagine-xl-3.0",
+  "task": "text-to-image",
+  "notes": "本仓库强调围绕书籍与轻小说封面设计场景的提示词与版式控制。"
+}
